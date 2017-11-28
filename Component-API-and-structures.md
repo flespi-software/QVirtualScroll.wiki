@@ -8,9 +8,7 @@
 |  date | Number  | The timestamp for dataset component  |0|
 |  filter | String  |  Init text for filter input |''|
 | mode |  Number |  Inverted mode. Color is applied to background instead. |0|
-| needShowMode |  Boolean |  Flag that displays need show mode control or not. |false|
-| needShowFilter |  Boolean |  Flag that displays need filter input or not. |false|
-| needShowPageScroll |  String |  String that displays which controls scroll by limit is needed show. Example: 'right left' |''|
+| viewConfig |  Object |  Config for view of component |{ needShowFilter: false,needShowMode: false,needShowPageScroll: '',needShowDate: false,needShowEtc: false}|
 | colsConfigurator |  String |  String that displays where need show control of configurator of cols. Can be a 'header', 'toolbar' and 'none' |'none'|
 | theme |  Object |  Object of params that modifies view of component |{color: 'dark', bgColor: 'white', controlsInverted: false, contentInverted: false}|
 
@@ -51,6 +49,18 @@ theme = {
     bgColor: 'dark', // background of controls
     contentInverted: true, // flag state of invert of content
     controlsInverted: true // flag state of invert of controls
+}
+
+````
+
+## viewConfig
+````javascript
+config = {
+    needShowMode: false, // Flag that displays need show mode control or not
+    needShowFilter: false, // Flag that displays need filter input or not
+    needShowPageScroll: '', // String that displays which controls scroll by limit is needed show. Example: 'right left'
+    needShowEtc: false // Flag that displays need show field etc in list items or not
+    needShowDate: false // Flag that displays need show date-set or not
 }
 
 ````
