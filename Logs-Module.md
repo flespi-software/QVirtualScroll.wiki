@@ -10,18 +10,20 @@ Module for processing and storing log messages from the channel
 |to| 'to' time limit| 0|
 |limit| Limit count of messages| 1000|
 |cols| Array of fields by settings of logs| []|
+|delay| delay of polling request| 2000|
 #### Actions
 | Name  |  Description  | Payload |
 |---|---|---|
 |getCols| Retrieving and saving a list of all message fields| *Empty*|
 |get| Retrieving and saving a list of all message| preaction: { name: preactionName, payload: preactionPayload }|
-|pollingGet| Retrieving and saving a list of all messages by long-polling| *Empty*|
+|pollingGet| Retrieving and saving a list of all messages by polling| *Empty*|
 #### Mutations
 | Name  |  Description  | Payload |
 |---|---|---|
 |setMessages| Saving a list of message| array_of_messages|
 |clearMessages| Clearing a list of all message| *Empty*|
 |setLimit| Setting a limit count of messages| limit|
+|setDelay| Setting a delay of polling requests| delay|
 |setFilter| Setting a filter string| filter_string|
 |setMode| Setting a mode of module(Real-Time or History)| mode(0-History, 1- Real-Time)|
 |setDate| Setting a 'from' and 'to' time limit of time| timestamp|
