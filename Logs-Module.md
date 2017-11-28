@@ -2,7 +2,7 @@ Module for processing and storing log messages from the channel
 #### Fields
 | Name  |  Description  | Init Value |
 |---|---|---|
-|active| ID of active channel| 0|
+|origin| origin of active instanse| ''|
 |messages| Array of messages by channel| []|
 |filter| Filter string| ''|
 |mode| Mode of module(Real-Time or History)| null|
@@ -15,7 +15,7 @@ Module for processing and storing log messages from the channel
 |---|---|---|
 |getCols| Retrieving and saving a list of all message fields| *Empty*|
 |get| Retrieving and saving a list of all message| preaction: { name: preactionName, payload: preactionPayload }|
-|pollingGet| Retrieving and saving a list of all messages every *delay* second| delay|
+|pollingGet| Retrieving and saving a list of all messages by long-polling| *Empty*|
 #### Mutations
 | Name  |  Description  | Payload |
 |---|---|---|
@@ -34,5 +34,5 @@ Module for processing and storing log messages from the channel
 |clearTimer| Killing interval of pollingGet action| *Empty*|
 |setReverse| Setting a flag 'reverse'| reverse_flag|
 |clear| Clearing state of module| *Empty*|
-|setActive| Setting a active channel id | id|
+|setOrigin| Setting a origin | string_of_origin|
 |setCols| Setting a array of fields by settings of logs | cols: [{name: 'field_name',width: 85,display: true,description: 'Description current field'}...]|
