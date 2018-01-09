@@ -11,6 +11,7 @@
 | viewConfig |  Object |  Config for view of component |{ needShowFilter: false,needShowMode: false,needShowPageScroll: '',needShowDate: false,needShowEtc: false}|
 | colsConfigurator |  String |  String that displays where need show control of configurator of cols. Can be a 'header', 'toolbar' and 'none' |'none'|
 | theme |  Object |  Object of params that modifies view of component |{color: 'dark', bgColor: 'white', controlsInverted: false, contentInverted: false}|
+| itemHeight |  Number |  Height of list item |19|
 
 ## Action
 ````javascript
@@ -48,7 +49,8 @@ theme = {
     color: 'white', // color of controls
     bgColor: 'dark', // background of controls
     contentInverted: true, // flag state of invert of content
-    controlsInverted: true // flag state of invert of controls
+    controlsInverted: true, // flag state of invert of controls
+    headerShow: true // flag need show header
 }
 
 ````
