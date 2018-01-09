@@ -11,9 +11,9 @@ import {
    VirtualScrollList
  },
  beforeCreate () {
-   this.$store.registerModule(MAIN_LOG_MODULE_NAME, channelsLogsModule(this.$store, Vue))
-   this.$store.registerModule(MAIN_CHANNEL_MODULE_NAME, channelsMessagesModule(this.$store, Vue))
-   this.$store.registerModule(MAIN_DEVICES_MODULE_NAME, devicesMessagesModule(this.$store, Vue))
+   this.$store.registerModule(MAIN_LOG_MODULE_NAME, channelsLogsModule(this.$store, Vue, LocalStorage, this.moduleName))
+   this.$store.registerModule(MAIN_CHANNEL_MODULE_NAME, channelsMessagesModule(this.$store, Vue, LocalStorage, this.moduleName))
+   this.$store.registerModule(MAIN_DEVICES_MODULE_NAME, devicesMessagesModule(this.$store, Vue, LocalStorage, this.moduleName))
  }
 ```
 Examples of config view of component by type of module
