@@ -1,3 +1,26 @@
+In quasar.conf.js
+```javascript
+framework: {
+  components: [
+    'QWindowResizeObservable',
+    'QInput',
+    'QToggle',
+    'QToolbar',
+    'QToolbarTitle',
+    'QDatetime',
+    'QBtn',
+    'QIcon',
+    'QSearch',
+    'QTooltip',
+    'QModal',
+    'QModalLayout',
+    'QSlider',
+    'QField',
+    'QCheckbox'
+  ]
+}
+```
+
 In App.vue (You can use component without of Vuex modules):
 ```javascript
 import {
