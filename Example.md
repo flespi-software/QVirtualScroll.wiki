@@ -2,7 +2,7 @@ In quasar.conf.js
 ```javascript
 framework: {
   components: [
-    'QWindowResizeObservable',
+    'QResizeObservable',
     'QInput',
     'QToggle',
     'QToolbar',
